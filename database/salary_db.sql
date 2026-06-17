@@ -1,6 +1,3 @@
-CREATE DATABASE salary_db;
-USE salary_db;
-
 CREATE TABLE admin (
     id INT AUTO_INCREMENT PRIMARY KEY,
     username VARCHAR(50),
